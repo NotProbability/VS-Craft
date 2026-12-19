@@ -13,6 +13,8 @@ VS Craft is an IDE for Minecraft development. Inspired by VS Code.
 
 ## Method 2
 
-1. Download the appimage from the repo
+1. Download _VS Craft Releases.zip_
 
-2. Double click the appimage
+2. Unzip the .zip file
+
+4. Double click the appimage
